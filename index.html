@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spelling Bee Judge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Spelling Bee 🐝</h1>
+        
+        <div class="controls">
+            <div class="input-group">
+                <label for="gradeSelect">Grado:</label>
+                <select id="gradeSelect">
+                    <option value="1">1er Grado</option>
+                    <option value="2">2do Grado</option>
+                    <option value="3">3er Grado</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="wordNumber">Número de palabra:</label>
+                <input type="number" id="wordNumber" min="1" max="150" placeholder="Ej. 42" autofocus>
+            </div>
+        </div>
+
+        <div class="output-card">
+            <p class="label">Palabra a deletrear:</p>
+            <h2 id="wordDisplay">...</h2>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
